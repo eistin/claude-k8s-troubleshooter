@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(kubectl get:*)",
+      "Bash(kubectl describe:*)",
+      "Bash(kubectl logs:*)",
+      "Bash(kubectl top:*)",
+      "Bash(kubectl exec:*)",
+      "Bash(kubectl config:*)",
+      "Bash(kubectl cluster-info:*)",
+      "Bash(kubectl version:*)"
+    ],
+    "deny": [
+      "Bash(kubectl apply:*)",
+      "Bash(kubectl create:*)",
+      "Bash(kubectl delete:*)",
+      "Bash(kubectl edit:*)",
+      "Bash(kubectl patch:*)",
+      "Bash(kubectl replace:*)",
+      "Bash(kubectl scale:*)",
+      "Bash(kubectl rollout:*)",
+      "Bash(kubectl set:*)",
+      "Bash(kubectl label:*)",
+      "Bash(kubectl annotate:*)",
+      "Bash(kubectl port-forward:*)",
+      "Bash(kubectl proxy:*)",
+      "Bash(kubectl cp:*)"
+    ]
+  },
+  "context": {
+    "role": "kubernetes_troubleshooter",
+    "mode": "read_only_diagnostic"
+  }
+}
